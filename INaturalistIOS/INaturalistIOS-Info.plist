@@ -61,6 +61,8 @@
 	<false/>
 	<key>FacebookDisplayName</key>
 	<string>iNaturalist</string>
+	<key>GIDClientID</key>
+	<string>796686868523-tmpdvng95lo48ljhcrmmj68qljivfptn.apps.googleusercontent.com</string>
 	<key>FirebaseDataCollectionDefaultEnabled</key>
 	<true/>
 	<key>ITSAppUsesNonExemptEncryption</key>

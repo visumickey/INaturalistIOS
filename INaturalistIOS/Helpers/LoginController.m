@@ -270,11 +270,8 @@ NSInteger INatMinPasswordLength = 6;
 #pragma mark - Google methods
 
 - (void)loginWithGoogleWithPresentingVC:(UIViewController *)presentingVC {
-    GIDConfiguration *config = [[GIDConfiguration alloc] initWithClientID:GoogleClientId];
-    
-    [GIDSignIn.sharedInstance signInWithConfiguration:config
-                             presentingViewController:presentingVC
-                                             callback:^(GIDGoogleUser * _Nullable user, NSError * _Nullable error) {
+    [GIDSignIn.sharedInstance signInWithPresentingViewController:presentingVC
+                                                        callback:^(GIDGoogleUser * _Nullable user, NSError * _Nullable error) {
         
         if (error || !user.authentication.idToken) {
             [self.delegate loginFailedWithError:error];
